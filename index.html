@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuclear Energy & SDG 7 | USF Engineering</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --accent: #00ffb3; --bg: #0f172a; --card: #1e293b; --text-muted: #94a3b8; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        body { scroll-behavior: smooth; background: var(--bg); color: white; line-height: 1.8; overflow-x: hidden; }
+
+        .scroll-section { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 100px 20px; max-width: 1200px; margin: auto; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .hero-section { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: linear-gradient(rgba(15,23,42,0.8), rgba(15,23,42,0.95)), url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2000&q=80') center/cover fixed; padding: 20px; }
+        
+        h1 { font-size: clamp(3rem, 8vw, 5rem); color: white; font-weight: 800; line-height: 1.1; margin-bottom: 20px; letter-spacing: -2px; }
+        h1 span { color: var(--accent); }
+        .hero-subtitle { font-size: clamp(1.2rem, 3vw, 1.8rem); color: var(--text-muted); max-width: 800px; margin-bottom: 50px; }
+        
+        .section-title { font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 40px; color: white; font-weight: 800; letter-spacing: -1px; }
+        .section-title span { color: var(--accent); }
+        .lead-text { font-size: 1.25rem; color: #cbd5e1; margin-bottom: 40px; max-width: 900px; }
+
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 40px; margin-bottom: 40px; }
+        .card { background: var(--card); padding: 40px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.05); }
+        .card h3 { color: var(--accent); font-size: 1.5rem; margin-bottom: 15px; }
+        
+        .info-panel { background: rgba(255,255,255,0.03); padding: 50px; border-radius: 25px; margin-bottom: 40px; border-left: 5px solid var(--accent); }
+        .info-panel h3 { font-size: 2rem; margin-bottom: 20px; color: white; }
+        .info-panel p { font-size: 1.1rem; color: var(--text-muted); margin-bottom: 20px; }
+        
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 15px; margin: 40px 0; border: 1px solid rgba(255,255,255,0.1); }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+
+        .references { padding: 100px 20px; background: #020617; font-size: 0.9rem; color: var(--text-muted); }
+        .ref-item { margin-bottom: 15px; padding-left: 30px; text-indent: -30px; max-width: 1100px; line-height: 1.4; }
+        .ref-item a { color: var(--accent); text-decoration: none; word-break: break-all; }
+
+        .fade-in { opacity: 0; transform: translateY(40px); transition: 1s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+
+    <header class="hero-section">
+        <h1>Powering <span>Tomorrow</span></h1>
+        <p class="hero-subtitle">University of South Florida engineering students exploring Nuclear Energy and the UN Sustainable Development Goal 7.</p>
+    </header>
+
+    <section class="scroll-section fade-in">
+        <h2 class="section-title">The UN Goal: <span>SDG 7</span></h2>
+        <p class="lead-text">Sustainable Development Goal 7 (SDG 7) is the global mandate to ensure access to affordable, reliable, sustainable, and modern energy for all [2].</p>
+        
+        <div class="grid-2">
+            <div class="card">
+                <h3>Universal Access</h3>
+                <p>SDG 7.1 aims to bridge the energy gap, as millions worldwide still lack basic electricity for health services and education [2].</p>
+            </div>
+            <div class="card">
+                <h3>Clean Transition</h3>
+                <p>Target 7.2 calls for a substantial increase in the global share of renewable and carbon-free energy sources to mitigate climate change [2].</p>
+            </div>
+        </div>
+        
+        <div class="info-panel">
+            <h3>Why Nuclear Fits SDG 7</h3>
+            <p>Unlike intermittent sources, nuclear power provides baseload electricity that runs 24/7/365, regardless of weather conditions [3]. This reliability is essential for maintaining the "modern energy" standard required by the UN [2]. Furthermore, nuclear projects are long-term investments, with plants now engineered to operate safely for 60 to 80 years, providing a consistent supply of carbon-free power for generations [3].</p>
+        </div>
+    </section>
+
+    <section class="scroll-section fade-in">
+        <h2 class="section-title">Economic <span>Impacts</span></h2>
+        <div class="info-panel">
+            <h3>Cost Stability & Growth</h3>
+            <p>Achieving SDG 7 through nuclear energy offers long-term cost stability [1]. While initial construction costs for nuclear facilities can be significant, the levelized cost of energy remains competitive due to the incredible energy density of the fuel [6]. One single uranium pellet holds as much energy as 1 ton of coal or 149 gallons of oil, allowing for massive economic output from a very small land footprint [6].</p>
+            <p>Decoupling economic growth from greenhouse gas emissions is the primary economic challenge of the 21st century [2]. By providing high-capacity, low-carbon power, nuclear energy supports heavy industry and commerce without the environmental taxes and health costs associated with fossil fuel pollution [3].</p>
+        </div>
+    </section>
+
+    <section class="scroll-section fade-in">
+        <h2 class="section-title">Engineering <span>Innovation</span></h2>
+        <p class="lead-text">Modern engineering is directly addressing the barriers to clean energy through three major technological shifts [4].</p>
+        
+        <div class="grid-2">
+            <div class="card">
+                <h3>Small Modular Reactors (SMRs)</h3>
+                <p>Engineers are designing factory-built, transportable reactors that reduce construction timelines and allow for flexible deployment in remote areas [4].</p>
+            </div>
+            <div class="card">
+                <h3>Inherent Passive Safety</h3>
+                <p>Next-gen reactors use natural laws—like gravity and natural convection—to shut down safely without human intervention or external power [5].</p>
+            </div>
+        </div>
+
+        <div class="info-panel">
+            <h3>Multidisciplinary Roles at USF</h3>
+            <p>Our team at USF Tampa applies diverse engineering disciplines to this problem [1]:</p>
+            <ul>
+                <li><strong>Industrial Engineering:</strong> Optimizing the ethical responsibility and efficiency of energy systems.</li>
+                <li><strong>Computer Engineering:</strong> Providing the structural clarity and leadership needed for complex digital control systems.</li>
+                <li><strong>Civil Engineering:</strong> Ensuring infrastructure safety, compliance, and effective communication on-site.</li>
+                <li><strong>Design Engineering:</strong> Making these complex systems understandable for the public through visual clarity.</li>
+            </ul>
+        </div>
+
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/jpDRfaWYk3I" title="How Nuclear Works" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <section class="scroll-section fade-in">
+        <h2 class="section-title">Why it <span>Matters to Us</span></h2>
+        <div class="info-panel">
+            <h3>A Student-Centric Perspective</h3>
+            <p>As USF students in Tampa, Florida, we are the next generation of leaders and voters who will inherit the consequences of today's energy decisions [1]. The climate crisis, pollution, and biodiversity loss caused by nonrenewable energy are not distant threats; they are challenges that will define our professional careers and quality of life [1].</p>
+            <p>Clean energy advocacy is vital for us because we are the workforce that will build, manage, and live within this new infrastructure. Whether through daily lifestyle changes, petitions, or entering engineering fields, we have the power to influence the transition toward a sustainable future [1].</p>
+        </div>
+    </section>
+
+    <footer class="references fade-in">
+        <div style="max-width: 1200px; margin: auto;">
+            <h2 style="color:white; margin-bottom:30px;">Sources</h2>
+            <div class="ref-item">[1] USF Engineering Team, "About Our Team Profile Document," 2026. <br><a href="https://github.com/kikbuts/GEA-v2/blob/main/About%20Our%20Team-1%20(1).pdf">https://github.com/kikbuts/GEA-v2/blob/main/About%20Our%20Team-1%20(1).pdf</a></div>
+            
+            <div class="ref-item">[2] United Nations, "Sustainable Development Goal 7: Affordable and Clean Energy," 2024. <br><a href="https://sdgs.un.org/goals/goal7">https://sdgs.un.org/goals/goal7</a></div>
+            
+            <div class="ref-item">[3] World Nuclear Association, "SDG7: Affordable and Clean Energy," 2025. <br><a href="https://world-nuclear.org/net-zero-nuclear/sdgs/sdg7-affordable-and-clean-energy">https://world-nuclear.org/net-zero-nuclear/sdgs/sdg7-affordable-and-clean-energy</a></div>
+            
+            <div class="ref-item">[4] U.S. Department of Energy (DOE), "Advanced Small Modular Reactors (SMRs)," 2024. <br><a href="https://www.energy.gov/ne/advanced-small-modular-reactors-smrs">https://www.energy.gov/ne/advanced-small-modular-reactors-smrs</a></div>
+            
+            <div class="ref-item">[5] World Nuclear Association, "Advanced Nuclear Power Reactors," 2024. <br><a href="https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-power-reactors/advanced-nuclear-power-reactors.aspx">https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-power-reactors/advanced-nuclear-power-reactors.aspx</a></div>
+            
+            <div class="ref-item">[6] Center for Sustainable Systems, "Nuclear Energy Factsheet," 2025. <br><a href="https://css.umich.edu/publications/factsheets/energy/nuclear-energy-factsheet">https://css.umich.edu/publications/factsheets/energy/nuclear-energy-factsheet</a></div>
+            
+            <div class="ref-item">[7] ENGIE Belgium, "How a Nuclear Plant Works," YouTube, 2020. <br><a href="https://www.youtube.com/watch?v=jpDRfaWYk3I">https://www.youtube.com/watch?v=jpDRfaWYk3I</a></div>
+        </div>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-in').forEach(section => observer.observe(section));
+    </script>
+</body>
+</html>
